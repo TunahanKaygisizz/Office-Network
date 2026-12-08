@@ -1,4 +1,10 @@
-📌 Project Overview
+<h1 align="center">🏢 Office Network Design</h1><p align="center">
+  A medium-sized company network designed and tested with <strong>Cisco Packet Tracer</strong>.
+</p><p align="center">
+  <img src="https://img.shields.io/badge/Platform-Cisco%20Packet%20Tracer-1598D4?logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />
+  <img src="https://img.shields.io/badge/Network Design-Office%20LAN-2563EB" alt="Office network design" />
+  <img src="https://img.shields.io/badge/Status-Completed-2E8B57" alt="Completed" />
+</p>📌 Project Overview
 This project models the wired and wireless network of a medium-sized company. The network is divided into six logical sections so that each department can use its own network while still communicating with other departments when permitted.
 
 The design uses VLANs, 802.1Q trunk links, and Router-on-a-Stick for inter-VLAN routing. Extended Access Control Lists (ACLs) are used to isolate the General Manager network from the other departments.
@@ -122,3 +128,6 @@ This repository is intended for educational and simulation purposes. The PDF cop
 👤 Author
 Selami Tunahan Kaygısız
 Computer Engineering Student — Marmara University
+<p align="center">
+  <sub>Designed and documented as a computer networking lab project using Cisco Packet Tracer.</sub>
+</p>
